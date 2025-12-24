@@ -1,0 +1,813 @@
+/* ========== FOOTER BASE ========== */
+/* ================= STYLES (SAME FILE) ================= */
+/* ================= STYLES ================= */
+/* ================= FOOTER ================= */
+
+.footer-wrapper {
+    background: linear-gradient(135deg, #0b1033, #121a4f);
+    padding: 70px 0 40px;
+    margin-bottom: 25px;
+    color: #ffffff;
+    font-family: 'Poppins', sans-serif;
+    margin-top: 3%;
+}
+
+.footer-brand {
+    display: flex;
+    flex-direction: column;
+    /* logo ABOVE text */
+    align-items: flex-start;
+    gap: 6px;
+}
+
+.footer-logo-img {
+    width: 110px;
+}
+
+.footer-logo-text {
+    font-size: 38px;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.footer-code {
+    color: #3b4ba3;
+}
+
+.footer-arena {
+    color: #e63946;
+}
+
+.footer-nav {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 38px;
+    justify-content: center;
+    font-size: 18px;
+}
+
+.footer-nav li {
+    cursor: pointer;
+}
+
+.footer-social i {
+    font-size: 22px;
+    margin-left: 18px;
+    cursor: pointer;
+}
+
+.footer-line {
+    border-color: rgba(255, 255, 255, 0.3);
+    margin: 35px 0;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 30px;
+    font-size: 16px;
+}
+
+.footer-copy {
+    font-size: 16px;
+    margin: 0;
+}
+
+@media (max-width: 768px) {
+    .footer-brand {
+        align-items: center;
+    }
+
+    .footer-nav {
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    .footer-links {
+        justify-content: center;
+        margin-bottom: 10px;
+    }
+
+    .footer-social i {
+        margin: 0 12px;
+    }
+}
+
+/* ================= HERO TEXT ================= */
+
+.hero-heading {
+    font-size: 3.2rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.hero-subtext {
+    font-size: 1rem;
+    color: #555;
+    max-width: 480px;
+    margin-top: 20px;
+}
+
+/* ================= COLORS ================= */
+
+.red {
+    color: #e63946;
+}
+
+.blue {
+    color: #3b4ba3;
+}
+
+/* ================= BUTTON ================= */
+
+.get-started-btn {
+    background-color: #3b4ba3;
+    color: #ffffff;
+    padding: 10px 32px;
+    border-radius: 25px;
+    border: none;
+    margin-top: 20px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.get-started-btn:hover {
+    background-color: #2f3d8f;
+}
+
+/* ================= HERO IMAGE ================= */
+
+.hero-right {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-image {
+    width: 100%;
+    max-width: 420px;
+    /* KEY: prevents overflow */
+    height: auto;
+}
+
+/* ================= MOBILE FIX ================= */
+
+@media (max-width: 768px) {
+    .hero-row {
+        flex-wrap: wrap;
+        /* allows content to fit */
+    }
+
+    .hero-left,
+    .hero-right {
+        text-align: center;
+    }
+
+    .hero-image {
+        max-width: 200px;
+        margin-top: 40px;
+    }
+}
+
+
+/* ---------- FEATURES ---------- */
+
+/* Horizontal scroll wrapper */
+.feature-scroll {
+    overflow-x: scroll;
+    padding-bottom: 20px;
+}
+
+
+
+/* Cards row */
+.feature-cards {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: nowrap;
+    min-width: fit-content;
+    /*  prevents clipping */
+}
+
+/* Card */
+.feature-card {
+    background: #ffffff;
+    padding: 35px 25px;
+    border-radius: 16px;
+    width: 320px;
+    flex-shrink: 0;
+    /*  keeps full card visible */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.feature-card:hover {
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.15);
+}
+
+.border-red {
+    border: 2px solid #e63946;
+}
+
+.feature-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 26px;
+    color: white;
+    margin: 0 auto 20px;
+}
+
+.red-bg {
+    background: #e63946;
+}
+
+.purple-bg {
+    background: #7b2cbf;
+}
+
+.feature-card h4 {
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.feature-card p {
+    color: #555;
+    font-size: 0.95rem;
+}
+
+
+
+
+/* ================= TESTIMONIALS SECTION ================= */
+
+.testimonial-exact {
+    background: #3b4ba3;
+    padding: 120px 0 160px;
+    position: relative;
+    overflow: hidden;
+    /*for red color corners */
+}
+
+/* ===== TRUE CORNER RED SHAPES ===== */
+.testimonial-exact::before {
+    content: "";
+    position: absolute;
+    width: 420px;
+    height: 420px;
+    background: #e63946;
+    border-radius: 50%;
+    top: -210px;
+    right: -110px;
+}
+
+.testimonial-exact::after {
+    content: "";
+    position: absolute;
+    width: 360px;
+    height: 360px;
+    background: #e63946;
+    border-radius: 50%;
+    bottom: -180px;
+    left: -180px;
+}
+
+/* ================= HEADING ================= */
+
+.testimonial-heading {
+    color: #ffffff;
+    font-size: 3.2rem;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    text-align: center;
+    margin-bottom: 90px;
+    position: relative;
+    z-index: 2;
+}
+
+/* ================= STAGE ================= */
+
+.testimonial-stage {
+    position: relative;
+    height: 380px;
+    margin-top: -180px;
+    /* move cards upward */
+}
+
+/* ================= CARD BASE ================= */
+
+.testimonial-box {
+    width: 300px;
+    position: absolute;
+}
+
+/* ================= CARD POSITIONS (GAPS ADDED) ================= */
+/* Increased horizontal distance between cards */
+
+.card-1 {
+    left: 0;
+    top: 20px;
+}
+
+.card-2 {
+    left: 360px;
+    /* ⬅️ increased gap */
+    top: 90px;
+}
+
+.card-3 {
+    left: 720px;
+    /* ⬅️ increased gap */
+    top: 160px;
+}
+
+/* ================= CARD HEADER ================= */
+
+.testimonial-top {
+    background: #e63946;
+    padding: 12px 16px;
+    border-radius: 12px 12px 0 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #ffffff;
+    /*//font color */
+    position: relative;
+    z-index: 2;
+}
+
+.testimonial-top img {
+    width: 44px;
+    height: 44px;
+    border-radius: 6px;
+    object-fit: cover;
+}
+
+.testimonial-top h5 {
+    margin: 0;
+    font-size: 1rem;
+}
+
+.testimonial-top span {
+    font-size: 0.72rem;
+    opacity: 0.85;
+}
+
+.stars {
+    margin-left: auto;
+    color: gold;
+    font-size: 0.85rem;
+}
+
+/* ================= CARD BODY ================= */
+
+.testimonial-body {
+    background: #ffffff;
+    padding: 24px 20px 44px;
+    border-radius: 0 0 14px 14px;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.25);
+    position: relative;
+}
+
+.testimonial-body p {
+    font-size: 0.88rem;
+    line-height: 1.6;
+    color: #333333;
+}
+
+/* ================= QUOTE MARK ================= */
+
+.quote {
+    position: absolute;
+    bottom: -34px;
+    left: 18px;
+    font-size: 80px;
+    color: #e63946;
+    font-weight: 500;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 992px) {
+    .testimonial-stage {
+        height: auto;
+        margin-top: 0;
+    }
+
+    .testimonial-box {
+        position: static;
+        margin: 40px auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .testimonial-heading {
+        font-size: 2.2rem;
+    }
+}
+
+/* ================= BUILT FOR EVERYONE ================= */
+
+.built-section {
+    padding: 100px 0;
+    background: #ffffff;
+    position: relative;
+    overflow: hidden;
+}
+
+/* ===== BLUE CORNER SHAPES (LIKE IMAGE) ===== */
+
+/* Top-right blue shape */
+.built-section::before {
+    content: "";
+    position: absolute;
+    top: -50px;
+    right: -50px;
+    width: 160px;
+    height: 160px;
+    background: #3b4ba3;
+    clip-path: polygon(50% 0%, 62% 22%, 85% 30%, 62% 38%,
+            50% 60%, 38% 38%, 15% 30%, 38% 22%);
+    z-index: 0;
+}
+
+/* Keep content above shapes */
+.built-section .container {
+    position: relative;
+    z-index: 2;
+}
+
+/* Heading */
+.built-heading {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 60px;
+    letter-spacing: -0.5px;
+}
+
+.red {
+    color: #e63946;
+}
+
+.blue {
+    color: #3b4ba3;
+}
+
+/* Cards */
+.built-cards {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.built-card {
+    position: relative;
+    width: 520px;
+    height: 320px;
+    border-radius: 22px;
+    overflow: hidden;
+}
+
+.built-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Overlay */
+.built-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.35);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.built-overlay h3 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+/* Button */
+.built-btn {
+    background: #3b4ba3;
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 30px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.built-btn:hover {
+    background: #2f3d8f;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .built-heading {
+        font-size: 2.2rem;
+    }
+
+    .built-card {
+        width: 100%;
+        height: 260px;
+    }
+}
+
+
+/* ================= HOW IT WORKS ================= */
+
+/* ================= HOW IT WORKS ================= */
+
+.how-section {
+    position: relative;
+    min-height: 100vh;
+    background: linear-gradient(90deg,
+            #3b4ba3 35%,
+            #e63946 35%);
+    overflow: hidden;
+}
+
+/* Container */
+.how-container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 80px 20px;
+    position: relative;
+
+}
+
+/* ================= IMAGE ================= */
+
+/* Image imported from src and positioned freely */
+.how-bg-image {
+    position: absolute;
+    left: -3px;
+    /* push into blue background */
+    top: 50%;
+    transform: translateY(-50%);
+    width: 420px;
+    max-width: none;
+    opacity: 0.95;
+    z-index: 1;
+    border-radius: 20px;
+
+    /* soft blend */
+    filter: drop-shadow(0 0 40px rgba(0, 0, 0, 0.15));
+}
+
+/* ================= RIGHT CONTENT ================= */
+
+.how-right {
+    margin-left: 45%;
+    /* reserve space for image */
+    color: white;
+    position: relative;
+    z-index: 2;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.how-right h2 {
+    font-size: 3.2rem;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.how-right p {
+    font-size: 1rem;
+    max-width: 420px;
+    margin-bottom: 40px;
+    line-height: 1.6;
+}
+
+/* ================= STEPS ================= */
+
+.steps {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+/* Individual step card */
+.step {
+    background: #ffffff;
+    color: #111;
+    border-radius: 16px;
+    padding: 22px 30px;
+    display: flex;
+    align-items: center;
+    width: 520px;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.18);
+    position: relative;
+}
+
+/* Step number */
+.num {
+    font-size: 1.6rem;
+    font-weight: 800;
+    margin-right: 16px;
+    color: #111;
+}
+
+/* Vertical divider */
+.line {
+    width: 1px;
+    height: 30px;
+    background: #d0d0d0;
+    margin-right: 20px;
+}
+
+/* Step title */
+.step h4 {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin: 0;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 992px) {
+    .how-bg-image {
+        position: static;
+        transform: none;
+        width: 100%;
+        margin-bottom: 40px;
+    }
+
+    .how-right {
+        margin-left: 0;
+        text-align: center;
+    }
+
+    .step {
+        width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .how-right h2 {
+        font-size: 2.4rem;
+    }
+}
+
+
+
+/* ================= SUBSCRIBE SECTION ================= */
+
+.subscribe-wrapper {
+    position: relative;
+    padding: 120px 20px 160px;
+    background: #ffffff;
+    overflow: hidden;
+}
+
+/* Blue box */
+.subscribe-box {
+    max-width: 1100px;
+    margin: auto;
+    background: #3b4ba3;
+    border-radius: 28px;
+    padding: 45px 20px;
+    text-align: center;
+    color: white;
+}
+
+.subscribe-box h2 {
+    font-size: 2.6rem;
+    font-weight: 700;
+    margin-bottom: 14px;
+}
+
+.subscribe-box p {
+    font-size: 1rem;
+    opacity: 0.9;
+    margin-bottom: 40px;
+}
+
+/* Input + button */
+.subscribe-input {
+    max-width: 700px;
+    margin: auto;
+    background: white;
+    border-radius: 18px;
+    padding: 8px;
+    display: flex;
+    align-items: center;
+}
+
+.subscribe-input input {
+    flex: 1;
+    border: none;
+    outline: none;
+    padding: 16px 22px;
+    font-size: 1rem;
+    border-radius: 18px;
+}
+
+.subscribe-input button {
+    background: #e63946;
+    color: white;
+    border: none;
+    padding: 14px 32px;
+    border-radius: 10px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.subscribe-box {
+    max-width: 1400px;
+    /* ⬅️ wider, matches other sections */
+}
+
+
+/* ================= DECORATIVE STARS ================= */
+
+.star {
+    position: absolute;
+    width: 80px;
+    height: 80px;
+    background: repeating-conic-gradient(#3b4ba3 0deg 10deg,
+            transparent 10deg 20deg);
+    border-radius: 50%;
+}
+
+.top-left {
+    top: 60px;
+    left: 60px;
+}
+
+.top-right {
+    top: 60px;
+    right: 60px;
+}
+
+.bottom-left {
+    bottom: 100px;
+    left: 40px;
+}
+
+.bottom-right {
+    bottom: 100px;
+    right: 40px;
+}
+
+/* ================= PAGE ARROWS ================= */
+
+.page-arrows {
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #2b2b2b;
+    border-radius: 30px;
+    display: flex;
+    gap: 2px;
+    padding: 6px;
+}
+
+.page-arrows button {
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 1.4rem;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+}
+
+.page-arrows button:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+    .subscribe-box h2 {
+        font-size: 2rem;
+    }
+
+    .subscribe-input {
+        flex-direction: column;
+        gap: 12px;
+        padding: 16px;
+    }
+
+    .subscribe-input button {
+        width: 100%;
+    }
+}
