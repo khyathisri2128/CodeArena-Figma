@@ -31,9 +31,9 @@ const Home = () => {
                 real-time feedback, and a supportive community.
               </p>
 
-              <button className="get-started-btn">
-                Get Started
-              </button>
+              <button className="get-started-btn"
+                onClick={() => navigate("/Signup")}
+              >Get Started</button>
             </div>
 
             {/* RIGHT IMAGE */}
